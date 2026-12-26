@@ -1,0 +1,6 @@
+# dataset — Python dependencies
+# Curated Indonesian dataset repository (CSV data + README). No Python code.
+# Install with: pip install -r requirements.txt
+#
+# This repo contains data files only, so there are no dependencies.
+# Add packages here if you later include processing scripts.
